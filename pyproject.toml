@@ -25,6 +25,7 @@ battery-arbitrage-sim = "battery_arbitrage.cli:main"
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-v --tb=short"
+pythonpath = ["src"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I"]
